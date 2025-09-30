@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+redis
+aioredis
+motor             # MongoDB async driver
+pymongo
+joblib
+scikit-learn
+numpy
+pandas
+pytest
+httpx

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "system-design-examples"
+version = "0.1.0"
+description = "System design mini-projects: URL Shortener, Chat Service, Recommendation System"
+authors = [{ name = "Aswin Tony" }]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "fastapi", "uvicorn", "pydantic", "redis", "aioredis",
+  "motor", "pymongo",
+  "numpy", "pandas", "scikit-learn", "joblib"
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "httpx"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
