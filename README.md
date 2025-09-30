@@ -1,8 +1,10 @@
 # system-design-examples
 
+# system-design-examples
+
+[![CI](https://github.com/Aswin20010/system-design-examples/actions/workflows/ci.yml/badge.svg)](https://github.com/Aswin20010/system-design-examples/actions)
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/api-FastAPI-teal.svg)](https://fastapi.tiangolo.com/)
-[![CI](https://github.com/<your-username>/system-design-examples/actions/workflows/ci.yml/badge.svg)](https://github.com/<your-username>/system-design-examples/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Design docs + runnable mini-demos for:
